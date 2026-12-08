@@ -17,6 +17,27 @@
       leave it as the baseline (a build-1 app will read it as "you are up to date").
     -->
     <item>
+        <title>Exhaustism 0.4.60</title>
+        <pubDate>Tue, 08 Dec 2026 02:18:32 -0800</pubDate>
+        <sparkle:version>74</sparkle:version>
+        <sparkle:shortVersionString>0.4.60</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        <description><![CDATA[<p><b>New: dyno sheet import, fabrication files, an Optimizer tab, and spark from your data.</b></p>
+<ul>
+<li><b>Dyno sheet import</b> (File &gt; Import Dyno Sheet): fit the simulated torque curve to a shop's dyno run. Nothing changes until you press Accept; Revert puts it back exactly.</li>
+<li><b>Fabrication files</b> (File &gt; Export Fabrication): a STEP model, bender data, a DXF and a material list, from the same cut list as the Build Sheet.</li>
+<li><b>Optimizer tab:</b> pick a design, add goals and limits, and run. It changes copies, never your design. Its settings are my choices for now; please check them.</li>
+<li><b>Spark is an input.</b> The app runs the spark you give it (maps on pressure, load or air per stroke, a knock map, or an ECU table import). Unknown timing uses a published default map with a yellow triangle.</li>
+<li><b>Intake Air Temp.</b> beside Ambient Temp. With an intake attached, the air enters at ambient unless you turn it on.</li>
+<li><b>Cylinder heat loss:</b> pick Annand 1963 (default) or Woschni 1967.</li>
+<li><b>No silent fallbacks:</b> an added collector, an orifice fallback or a step position that cannot fit is said by name.</li>
+<li><b>The power and torque chart has data again</b> (friction uses the published PNH law, with a yellow triangle).</li>
+<li><b>Known:</b> El Presidente's stock cat and muffler leave a 50 mm tailpipe piece, and the mesh warning names it. A sweep of it can show tiny steps (about 0.02 dB) where it settles in one more cycle.</li>
+</ul>
+<p>Simulated numbers move in this release (spark as an input, intake air at ambient, the friction law, the El Presidente stock tail). Every move is listed with its cause in the release log.</p>]]></description>
+        <enclosure url="https://github.com/ianfreeze/exhaustism-releases/releases/download/v0.4.60/Exhaustism-0.4.60.zip" length="16474423" type="application/octet-stream" sparkle:edSignature="6h1NAHabkb+alu6eyhrC62sn0YdKwUUFV1J5qyoJGkhXVWKV579x1JgTgw/l4/PPWeeG608oVSOpMKj1hrcuAg=="/>
+    </item>
+    <item>
         <title>Exhaustism 0.4.59</title>
         <pubDate>Thu, 19 Nov 2026 03:32:52 -0800</pubDate>
         <sparkle:version>73</sparkle:version>
