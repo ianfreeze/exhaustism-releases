@@ -17,6 +17,20 @@
       leave it as the baseline (a build-1 app will read it as "you are up to date").
     -->
     <item>
+        <title>Exhaustism 0.4.61</title>
+        <pubDate>Tue, 08 Dec 2026 18:51:37 -0800</pubDate>
+        <sparkle:version>75</sparkle:version>
+        <sparkle:shortVersionString>0.4.61</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        <description><![CDATA[<p><b>New: a Burn speed field, and tumble ratios for a changed intake port.</b></p>
+<ul>
+<li><b>Burn speed</b> (Inspector, Cylinder): one number for how fast the flame burns in your engine, against the engine the burn formula was measured on. 1.0 is that engine and is the default. Click the yellow triangle for the range measured so far (1.0 to 3.0) and how to set it from your timing map. It changes only the main burn, not the delay from the spark or the burn shape. A value of 0 or less is refused and the field says why.</li>
+<li><b>Tumble ratio, your port / stock port</b> (Inspector, Cylinder, research): with the research ignition-delay burn law on, two optional bench tumble ratios scale the delay and the burn for a changed intake port. Blank by default. The same research law now scales its delay to your engine's stroke. Off by default.</li>
+</ul>
+<p>No calculated numbers change unless you type a Burn speed or turn on the research burn law.</p>]]></description>
+        <enclosure url="https://github.com/ianfreeze/exhaustism-releases/releases/download/v0.4.61/Exhaustism-0.4.61.zip" length="16583646" type="application/octet-stream" sparkle:edSignature="pWiNMzthe3n4hYRd2QbWAxfysuPXiHXlbkx0C+DRY1aVG3wim6c5tulcre1a6SJS3ZMurpF97c1W8uFfxMrnCA=="/>
+    </item>
+    <item>
         <title>Exhaustism 0.4.60</title>
         <pubDate>Tue, 08 Dec 2026 02:18:32 -0800</pubDate>
         <sparkle:version>74</sparkle:version>
