@@ -17,6 +17,21 @@
       leave it as the baseline (a build-1 app will read it as "you are up to date").
     -->
     <item>
+        <title>Exhaustism 0.4.62</title>
+        <pubDate>Tue, 08 Dec 2026 23:09:00 -0800</pubDate>
+        <sparkle:version>76</sparkle:version>
+        <sparkle:shortVersionString>0.4.62</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        <description><![CDATA[<p><b>New: Near-Wall Layer, a third choice under Cylinder heat loss (research, off by default).</b></p>
+<ul>
+<li><b>Cylinder heat loss: Near-Wall Layer</b> (Inspector, Cylinder, research): a third choice beside Annand 1963 (still the default) and Woschni 1967. It models the thin layer of gas next to the cylinder wall: the layer is squeezed with the cylinder pressure, passes heat to the wall, and is swapped for core gas by the turbulence, held back near the wall the way it was measured on the TCC-III research engine. Where the flame has reached a wall, that part of the layer fills with burned gas.</li>
+<li>It was checked on TCC-III and on one outside fired engine at 2000 rpm, so it shows a yellow triangle and one line with its limits. In most checks it takes less heat out than Annand 1963, so exhaust-valve pressure and temperature come out higher, and runs take longer.</li>
+<li>It cannot be on together with Post-flame wall heat: the run is refused and the message names both settings. If the layer calculation fails, the run is refused with the crank angle and the reason.</li>
+</ul>
+<p>No calculated numbers change unless you pick Near-Wall Layer under Cylinder heat loss.</p>]]></description>
+        <enclosure url="https://github.com/ianfreeze/exhaustism-releases/releases/download/v0.4.62/Exhaustism-0.4.62.zip" length="17190773" type="application/octet-stream" sparkle:edSignature="39wH4OB0fKaqMjRmnZZsxQlCeYiOZBfSvvmuXE6YGacp7bUS2zKeg2oX5aI/wtJf6DXUfadvdLgTUWmqwXNUDA=="/>
+    </item>
+    <item>
         <title>Exhaustism 0.4.61</title>
         <pubDate>Tue, 08 Dec 2026 18:51:37 -0800</pubDate>
         <sparkle:version>75</sparkle:version>
