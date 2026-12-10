@@ -17,6 +17,23 @@
       leave it as the baseline (a build-1 app will read it as "you are up to date").
     -->
     <item>
+        <title>Exhaustism 0.4.63</title>
+        <pubDate>Thu, 10 Dec 2026 05:42:39 -0800</pubDate>
+        <sparkle:version>77</sparkle:version>
+        <sparkle:shortVersionString>0.4.63</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        <description><![CDATA[<p><b>Fixes: the Inspector no longer freezes; clearer Near-Wall Layer messages; a crash notice instead of a silent crash.</b></p>
+<ul>
+<li><b>The Inspector no longer freezes.</b> The cylinder line, the exhaust gas line, the burned-gas rows, the resonator rows and the resolved bandwidth are now calculated in the background. After you change the design they show "Computing…" for a few seconds (about 2 s with Annand 1963, about 11 s with Near-Wall Layer). The app stays live while they calculate.</li>
+<li><b>Clearer messages when the Near-Wall Layer fails.</b> When the layer calculation refuses a cycle, the Inspector, the Algebraic Quick-Check horn cutoff and the Target Sound panel show the reason and no number. If the burned-gas temperature was held at 3000 K, the cylinder line says on how many layer steps.</li>
+<li><b>Near-Wall Layer grid.</b> The layer grid now takes its density at the crank angle of peak pressure. Results with Near-Wall Layer move a little: wall heat by 0.03 % or less, exhaust-valve temperature by 0.1 K or less.</li>
+<li><b>A crash notice instead of a silent crash.</b> Runs now calculate on threads with a larger memory stack, so designs that ran out of stack now finish. If a run still runs out of stack, the app stops, and at the next launch it shows "The last run stopped the app" with the reason.</li>
+<li>A full rpm sweep can take about 4 % longer than in 0.4.62.</li>
+</ul>
+<p>No calculated numbers change with Annand 1963 (the default) or Woschni 1967.</p>]]></description>
+        <enclosure url="https://github.com/ianfreeze/exhaustism-releases/releases/download/v0.4.63/Exhaustism-0.4.63.zip" length="17473485" type="application/octet-stream" sparkle:edSignature="AeplekMbh8QkWyeahU42ZJAcCehlHI0B9/EnyjNoFfMy0H5dtKM+wCgiiCARa03XtwV/djWWmbnzEEYNm1aJCQ=="/>
+    </item>
+    <item>
         <title>Exhaustism 0.4.62</title>
         <pubDate>Tue, 08 Dec 2026 23:09:00 -0800</pubDate>
         <sparkle:version>76</sparkle:version>
