@@ -17,6 +17,19 @@
       leave it as the baseline (a build-1 app will read it as "you are up to date").
     -->
     <item>
+        <title>Exhaustism 0.4.64</title>
+        <pubDate>Mon, 21 Dec 2026 15:23:41 -0800</pubDate>
+        <sparkle:version>78</sparkle:version>
+        <sparkle:shortVersionString>0.4.64</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        <description><![CDATA[<p><b>Near-Wall Layer: a timing fix for motored cycles.</b></p>
+<ul>
+<li><b>Near-Wall Layer:</b> on a motored (unfired) cycle it uses the core gas temperature before the flame, so its heat peak lands at the right crank angle. On a motored cycle the layer now takes out more heat (about 54 % more on El Presidente with no fuel). Fired cycles do not change.</li>
+</ul>
+<p>No calculated numbers change with Annand 1963 (the default) or Woschni 1967. Nothing changes unless you pick Near-Wall Layer.</p>]]></description>
+        <enclosure url="https://github.com/ianfreeze/exhaustism-releases/releases/download/v0.4.64/Exhaustism-0.4.64.zip" length="17480736" type="application/octet-stream" sparkle:edSignature="ekRukYOM2iA3oAUuYg3KpR9IrRPhBzV/cBmk4RK6MY2qAhfiAlPBDWVXVHyIK4ehpzMdxLRxnQMt9UHE2e4nBQ=="/>
+    </item>
+    <item>
         <title>Exhaustism 0.4.63</title>
         <pubDate>Thu, 10 Dec 2026 05:42:39 -0800</pubDate>
         <sparkle:version>77</sparkle:version>
