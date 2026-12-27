@@ -17,6 +17,26 @@
       leave it as the baseline (a build-1 app will read it as "you are up to date").
     -->
     <item>
+        <title>Exhaustism 0.4.65</title>
+        <pubDate>Sat, 26 Dec 2026 16:33:51 -0800</pubDate>
+        <sparkle:version>79</sparkle:version>
+        <sparkle:shortVersionString>0.4.65</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        <description><![CDATA[<p><b>A design clean-up: safer projects, fuller Undo, a calmer Settings pane, larger text.</b></p>
+<ul>
+<li><b>Open and New Project ask before they replace unsaved work.</b> You can save, not save, or cancel. The title bar shows "Edited" when the file does not hold your latest changes. The first time after this update it may ask even if you changed nothing.</li>
+<li><b>Undo after you delete a preset brings back its sweep and its Compare curves</b>, not only the preset. "Delete everything" can be undone too.</li>
+<li><b>Controls that were hidden are back in view.</b> The switch between Scavenging and Power and torque is at the top of the chart. Notes no longer cover the lines under the charts or the playback controls. The captions under the Underbody drawing no longer print over each other.</li>
+<li><b>A calmer Settings pane.</b> Heat-loss, friction, gas and solver options are together in a closed Advanced group. Warnings are triangles: hover or click to read them.</li>
+<li><b>Search in Presets</b>, and the Delete key removes the selected presets.</li>
+<li><b>A Simulation menu</b> with Run (⌘R), Stop (⌘.) and Add to Compare. The four tabs are on ⌘1 to ⌘4.</li>
+<li><b>One Help window</b> that you can resize and read beside your work.</li>
+<li>Larger text, and better keyboard and VoiceOver support.</li>
+</ul>
+<p>No calculated numbers change.</p>]]></description>
+        <enclosure url="https://github.com/ianfreeze/exhaustism-releases/releases/download/v0.4.65/Exhaustism-0.4.65.zip" length="17799982" type="application/octet-stream" sparkle:edSignature="k1bNSZRCezNu+r2rF8jpUv1TPlwhfnxhxsT3AIjKDajyWsJx0jcUtt7aF65OYXjWEwH85sM47aETNxnDpIQlBQ=="/>
+    </item>
+    <item>
         <title>Exhaustism 0.4.64</title>
         <pubDate>Mon, 21 Dec 2026 15:23:41 -0800</pubDate>
         <sparkle:version>78</sparkle:version>
